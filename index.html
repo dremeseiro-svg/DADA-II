@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PROYECTO BULD - POEMAS - DADA - DADÁ 2 - DANIEL REMESEIRO</title>
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,700;0,900;1,400;1,900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #ffffff;
+            --text-color: #000000;
+        }
+
+        body, html {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0; padding: 0;
+            font-family: 'Courier Prime', monospace;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+        }
+
+        .page-wrapper {
+            width: 100%;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 20px;
+            box-sizing: border-box;
+            position: relative;
+        }
+
+        /* --- CONTENEDOR EXPANSIVO SISMOGRÁFICO --- */
+        .dada-container {
+            max-width: 720px;
+            width: 100%;
+            border-left: 6px solid #000;
+            border-right: 1px dashed #000;
+            padding: 40px 20px;
+            position: relative;
+            background: #fff;
+        }
+
+        .dada-header {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            font-weight: 900;
+            letter-spacing: -2px;
+            border-bottom: 2px solid #000;
+            padding-bottom: 15px;
+            margin-bottom: 35px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        /* --- TIPOGRAFÍA Y OPERADORES VISUALES --- */
+        .block-black {
+            background: #000;
+            color: #fff;
+            padding: 3px 10px;
+            font-weight: bold;
+            display: inline-block;
+            letter-spacing: 3px;
+        }
+
+        .block-invert {
+            border: 2px solid #000;
+            padding: 2px 8px;
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-weight: bold;
+        }
+
+        .rotated-diag-left {
+            display: inline-block;
+            transform: rotate(-7deg) scale(1.1);
+            background: #000;
+            color: #fff;
+            padding: 4px 12px;
+            margin: 10px 0;
+        }
+
+        .rotated-diag-right {
+            display: inline-block;
+            transform: rotate(6deg);
+            border-bottom: 3px double #000;
+            font-size: 1.4rem;
+            font-weight: bold;
+        }
+
+        .dada-line {
+            margin: 22px 0;
+            line-height: 1.8;
+            font-size: 1.05rem;
+            position: relative;
+        }
+
+        .shift-right { margin-left: 20%; }
+        .shift-far-right { margin-left: 40%; }
+        .shift-center { text-align: center; }
+
+        .big-symbol {
+            font-size: 1.8rem;
+            vertical-align: middle;
+            line-height: 0;
+        }
+
+        .fracture-zone {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 12px;
+            margin: 35px 0;
+            text-align: center;
+            background: repeating-linear-gradient(
+                45deg,
+                #000,
+                #000 10px,
+                #fff 10px,
+                #fff 20px
+            );
+            color: #fff;
+            padding: 10px;
+            mix-blend-mode: difference;
+        }
+
+        .footer-dada {
+            margin-top: 50px;
+            font-size: 0.7rem;
+            letter-spacing: 2px;
+            text-align: left;
+            border-top: 3px double #000;
+            padding-top: 15px;
+            font-weight: bold;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        @media print {
+            @page { margin: 0; size: A4 portrait; }
+            .dada-container { border-right: none; }
+        }
+    </style>
+</head>
+<body>
+
+<section class="page-wrapper">
+    <div class="dada-container">
+        
+        <div class="dada-header">
+            <span>🗲 DADÁ II</span>
+            <span style="font-size: 1rem; font-family: 'Courier Prime';">[ 🕀 ☍ ☌ ⚝ ]</span>
+        </div>
+
+        <!-- FRACTURA 1: EL BOSQUE INDOMABLE Y LA SED -->
+        <div class="dada-line">
+            <span class="block-black">RESPIRO</span> ➔ ☌ <em>el desorden indomable</em> <span class="big-symbol">🗲</span><br>
+            de un <span class="rotated-diag-right">B O S Q U E</span> ♣ ♤ ♣<br>
+            <span class="shift-right">EN LA DEMENCIA <strong>[ ∅ NO HAY CAMINOS ]</strong></span>
+        </div>
+
+        <div class="dada-line shift-far-right">
+            solo un pedregal ::: <span class="block-invert">de piedras negras</span> ::: 🕁<br>
+            que atravesamos ─── <strong>[ WITH THIRST / CON SED ]</strong>
+        </div>
+
+        <!-- ZONA DE SISMO / RAYADO DADAÍSTA -->
+        <div class="fracture-zone">
+            ☍ DE-MENTE ☍
+        </div>
+
+        <!-- FRACTURA 2: BOTÁNICA Y MENTIRA IMAGINADA -->
+        <div class="dada-line">
+            mientras está flotando ░░▒▓ <strong>[ EL AIRE ]</strong> ▓▒░░<br>
+            <span class="shift-center" style="display:block;">
+                en mis <span class="rotated-diag-left">P U L M O N E S</span> 🕇
+            </span>
+            siento el aroma 🎕 ✦ 🎕 que me regala <span class="block-black">VERDOR</span><br>
+            <span class="shift-right">⚓ <strong>: LO AJENO :</strong> ⚓</span>
+        </div>
+
+        <div class="dada-line">
+            AL FINAL ➔ ⚖ <em>la lucidez de las mentiras imaginadas</em><br>
+            y las <span class="rotated-diag-right">verdades conquistadas</span> ⚔<br>
+            <span class="shift-far-right">DESVELAN ☤ <em>el misterio</em></span>
+        </div>
+
+        <!-- FRACTURA 3: COLAPSO Y SISMOGRAMA FINAL -->
+        <div class="dada-line shift-center" style="margin-top: 40px;">
+            <span style="font-size: 2rem; font-family: 'Playfair Display'; font-weight: 900; letter-spacing: 6px;">
+                DE LA DERROTA ⚰
+            </span><br>
+            <span class="block-black" style="font-size: 1.4rem; margin-top: 10px; transform: rotate(2deg);">
+                HOY SOY MÁS DE-MENTE 🕀 ⚡
+            </span>
+        </div>
+
+        <div class="footer-dada">
+            <span>© Daniel Remeseiro · PROYECTO BULD </span>
+            <span>POEMAS · DADÁ · DADÁ II</span>
+        </div>
+
+    </div>
+</section>
+
+</body>
+</html>
